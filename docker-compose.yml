@@ -1,6 +1,7 @@
 # TeleScope v2. Commands (from the project root):  make build | make shell | make pipeline | make app ...
 # Folders on the host (set them in .env, see .env.example):
-#   RAW_DIR      raw messages: NOT needed (the work starts from the cleaned Parquet); only `make pipeline` uses it, via docker-compose.raw.yml
+#   RAW_DIR      Raw messages (ZIP files from GESIS). NOT needed for analysis (which starts from cleaned Parquet); 
+#                only `make pipeline` uses it, via docker-compose.raw.yml
 #   SPARK_TMP    Spark shuffle files, keep it on an internal disk with free space
 x-telescope: &telescope
   image: telescope:v2

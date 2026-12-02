@@ -187,7 +187,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1083147172,fa,inferred,,Iran,Mashhad,title,مشهد,1,direct_inferred,1.0,3.5,,,
 1083151174,uk,channel_language,,Ukraine,Lviv,title,львівськии,1,direct_channel_language,1.0,2.0,5.0,0.732,0.0
 1083284601,uk,channel_language,,Ukraine,Lviv,title,львів,1,direct_channel_language,1.0,2.0,3.0,0.973,1.0
-1083633799,uk,votes,only candidate,Ukraine,Kyiv,title,киів,1,direct_votes,1.0,2.0,,,
+1083633799,uk,title_language,,Ukraine,Kyiv,title,киів,1,direct_title_language,1.0,2.0,,,
 1084411173,ru,channel_language,,Russia,Khabarovsk,title,хабаровск,1,direct_channel_language,1.0,10.0,-12.0,0.231,1.0
 1084609357,ru,inferred,,Russia,Saint Petersburg,title,санкт-петербурга,1,direct_inferred,1.0,3.0,,,
 1084689206,ru,channel_language,,Russia,Saint Petersburg,title,спб,1,direct_channel_language,1.0,3.0,2.0,0.928,1.0
@@ -428,6 +428,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1135622149,ru,channel_language,,Russia,Irkutsk,title,иркутск,1,direct_channel_language,1.0,8.0,9.0,0.697,1.0
 1135677808,ru,channel_language,,Russia,Saint Petersburg,title,петербургская,1,direct_channel_language,1.0,3.0,7.0,0.305,0.0
 1135758880,ru,channel_language,,Russia,Moscow,title,москва,1,direct_channel_language,1.0,3.0,2.0,0.878,1.0
+1135881062,en,title_language,,UK,London,title,london,1,direct_title_language,1.0,0.0,,,
 1136018006,ru,inferred,,Russia,Saint Petersburg,title,петербург,1,direct_inferred,1.0,3.0,,,
 1136068309,uk,channel_language,,Ukraine,Kyiv,title,kyiv,1,direct_channel_language,1.0,2.0,3.0,0.916,1.0
 1136214108,ru,title_language,,Russia,Novosibirsk,title,новосибирска,1,direct_title_language,1.0,7.0,7.0,0.887,1.0
@@ -861,7 +862,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1203907155,ru,channel_language,,Russia,Saint Petersburg,title,санкт-петербургу,1,direct_channel_language,1.0,3.0,2.0,0.919,1.0
 1204172759,ru,channel_language,,Russia,Irkutsk,title,иркутск,1,direct_channel_language,1.0,8.0,6.0,0.878,1.0
 1204432361,ru,channel_language,,Russia,Saint Petersburg,title,спб,1,direct_channel_language,1.0,3.0,3.0,0.929,1.0
-1205560157,it,votes,only candidate,Italy,Rome,title,roma,1,direct_votes,1.0,1.0,,,
+1205560157,it,inferred,,Italy,Rome,title,roma,1,direct_inferred,1.0,1.0,,,
 1205805229,ru,channel_language,,Russia,Moscow,title,москва,1,direct_channel_language,1.0,3.0,3.0,0.954,1.0
 1205864618,ru,channel_language,,Russia,Moscow,title,moscow,1,direct_channel_language,1.0,3.0,-2.0,0.171,0.0
 1205933995,ru,channel_language,,Russia,Khabarovsk,title,хабаровские,1,direct_channel_language,1.0,10.0,9.0,0.859,1.0
@@ -1018,7 +1019,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1230350938,uk,channel_language,,Ukraine,Chernihiv,title,чернігів,1,direct_channel_language,1.0,2.0,4.0,0.772,1.0
 1230524240,ru,channel_language,,Russia,Saint Petersburg,title,петербург,1,direct_channel_language,1.0,3.0,0.0,0.789,0.0
 1230636083,ru,channel_language,,Russia,Irkutsk,title,иркутск,1,direct_channel_language,1.0,8.0,9.0,0.51,1.0
-1230652187,uk,votes,share,Ukraine,Kharkiv,title,харьков,1,direct_votes,1.0,2.0,,,
+1230652187,uk,inferred,,Ukraine,Kharkiv,title,харьков,1,direct_inferred,1.0,2.0,,,
 1230787208,ru,channel_language,,Russia,Vladivostok,title,владивостока,1,direct_channel_language,1.0,10.0,10.0,0.923,1.0
 1230812752,ru,channel_language,,Russia,Krasnodar,title,краснодар,1,direct_channel_language,1.0,3.0,3.0,0.932,1.0
 1230988155,ru,channel_language,,Russia,Vladivostok,title,владивосток,1,direct_channel_language,1.0,10.0,8.0,0.424,1.0
@@ -1834,7 +1835,6 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1347813009,fa,channel_language,,Iran,Tehran,title,تهران,1,direct_channel_language,1.0,3.5,4.0,0.741,1.0
 1347874502,uk,inferred,,Ukraine,Kyiv,title,киів,1,direct_inferred,1.0,2.0,,,
 1347988358,ru,channel_language,,Russia,Volgograd,title,волгоград,1,direct_channel_language,1.0,3.0,3.0,0.821,1.0
-1348027946,uk,votes,only candidate,Ukraine,Mariupol,title,mariupol,1,direct_votes,1.0,2.0,,,
 1348122269,ru,channel_language,,Russia,Khabarovsk,title,хабаровская,1,direct_channel_language,1.0,10.0,5.0,0.762,0.0
 1348286371,ru,inferred,,Russia,Saint Petersburg,title,санкт-петербург,1,direct_inferred,1.0,3.0,,,
 1348304734,ru,inferred,,Russia,Perm,title,пермь,1,direct_inferred,1.0,5.0,,,
@@ -2129,7 +2129,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1393552508,ru,channel_language,,Russia,Moscow,title,москвы,1,direct_channel_language,1.0,3.0,2.0,0.738,1.0
 1393736464,ru,inferred,,Russia,Ufa,username,ufa,1,direct_inferred,1.0,5.0,,,
 1393910815,ru,channel_language,,Russia,Volgograd,title,волгоградскии,1,direct_channel_language,1.0,3.0,5.0,0.843,1.0
-1393960662,uk,votes,only candidate,Ukraine,Dnipro,username,dnipro,1,direct_votes,1.0,2.0,,,
+1393960662,uk,title_language,,Ukraine,Dnipro,username,dnipro,1,direct_title_language,1.0,2.0,,,
 1394179307,ru,channel_language,,Russia,Chelyabinsk,title,челябинскои,1,direct_channel_language,1.0,5.0,5.0,0.869,1.0
 1394289580,ru,channel_language,,Russia,Saint Petersburg,title,питера,1,direct_channel_language,1.0,3.0,3.0,0.673,1.0
 1394364148,ru,channel_language,,Russia,Krasnodar,title,краснодар,1,direct_channel_language,1.0,3.0,2.0,0.765,1.0
@@ -2575,7 +2575,6 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1468009272,ru,channel_language,,Ukraine,Donetsk,title,донецк,1,direct_channel_language,1.0,2.0,4.0,0.638,1.0
 1468014049,ru,channel_language,,Russia,Irkutsk,title,иркутскои,1,direct_channel_language,1.0,8.0,7.0,0.823,1.0
 1468054722,uk,channel_language,,Ukraine,Poltava,title,полтава,1,direct_channel_language,1.0,2.0,3.0,0.965,1.0
-1468152053,uk,votes,only candidate,Ukraine,Mariupol,title,мариуполь,1,direct_votes,1.0,2.0,,,
 1468345668,ru,inferred,,Russia,Vladivostok,title,владивосток,1,direct_inferred,1.0,10.0,,,
 1468357778,ru,inferred,,Russia,Moscow,title,москвин,1,direct_inferred,1.0,3.0,,,
 1468577127,ru,inferred,,Russia,Moscow,title,москвы,1,direct_inferred,1.0,3.0,,,
@@ -2628,7 +2627,6 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1477023012,ru,channel_language,,Russia,Moscow,title,москва,1,direct_channel_language,1.0,3.0,6.0,0.36,0.0
 1477171909,ru,channel_language,,Russia,Rostov-on-Don,title,ростов,1,direct_channel_language,1.0,3.0,3.0,0.912,1.0
 1477347561,ru,channel_language,,Russia,Saint Petersburg,title,петербург,1,direct_channel_language,1.0,3.0,1.0,0.81,1.0
-1477367974,uk,votes,only candidate,Ukraine,Odesa,username,odessa,1,direct_votes,1.0,2.0,,,
 1477498104,ru,channel_language,,Russia,Moscow,title,москва,1,direct_channel_language,1.0,3.0,3.0,0.971,1.0
 1477550569,ru,inferred,,Russia,Saint Petersburg,title,питере,1,direct_inferred,1.0,3.0,,,
 1477659746,ru,channel_language,,Russia,Krasnodar,title,краснодарского,1,direct_channel_language,1.0,3.0,2.0,0.835,1.0
@@ -3889,7 +3887,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1665841727,ru,channel_language,,Russia,Volgograd,title,волгоградскои,1,direct_channel_language,1.0,3.0,4.0,0.721,1.0
 1665872098,ru,inferred,,Russia,Khabarovsk,title,khabarovsk,1,direct_inferred,1.0,10.0,,,
 1666034292,ru,title_language,,Russia,Samara,title,самара,1,direct_title_language,1.0,4.0,1.0,0.709,0.0
-1666236124,uk,votes,share,Ukraine,Kharkiv,title,харьков,1,direct_votes,1.0,2.0,,,
+1666236124,uk,inferred,,Ukraine,Kharkiv,title,харьков,1,direct_inferred,1.0,2.0,,,
 1666296283,uk,channel_language,,Ukraine,Kherson,title,херсон,1,direct_channel_language,1.0,2.0,4.0,0.836,1.0
 1666472397,ru,inferred,,Russia,Vladivostok,title,владивосток,1,direct_inferred,1.0,10.0,,,
 1666530942,ru,channel_language,,Russia,Irkutsk,title,иркутске,1,direct_channel_language,1.0,8.0,,,
@@ -5757,7 +5755,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1004325579,ru,inferred,,Russia,Samara,neighbour vote,,1,neighbours,0.9677,4.0,,,
 1004335296,,,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
 1004411519,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
-1004423198,fa,votes,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
+1004423198,fa,inferred,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
 1004462476,,,,Iran,Mashhad,neighbour vote,,1,neighbours,1.0,3.5,,,
 1004476180,ru,channel_language,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.955,1.0
 1004476429,fa,inferred,,Iran,Mashhad,neighbour vote,,1,neighbours,1.0,3.5,,,
@@ -7540,7 +7538,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1125309019,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.768,1.0
 1125355671,,,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,,,
 1125358137,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.847,1.0
-1125359445,ru,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1125359445,ru,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1125360679,,,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1125389410,,,,Russia,Chelyabinsk,neighbour vote,,1,neighbours,1.0,5.0,,,
 1125410776,ru,inferred,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
@@ -9082,7 +9080,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1174133549,,,,Russia,Tyumen,neighbour vote,,1,neighbours,1.0,5.0,,,
 1174161576,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.692,1.0
 1174212160,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.93,1.0
-1174240294,uk,votes,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1174240294,uk,inferred,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1174284064,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.7634,3.0,4.0,0.854,1.0
 1174286758,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.6471,3.0,3.0,0.93,1.0
 1174334281,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.762,1.0
@@ -9342,7 +9340,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1182600630,uk,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.911,1.0
 1182607445,ru,channel_language,,Russia,Krasnodar,neighbour vote,,1,neighbours,0.9,3.0,4.0,0.835,1.0
 1182635364,,,,Russia,Omsk,neighbour vote,,1,neighbours,1.0,6.0,,,
-1182659545,ru,votes,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
+1182659545,ru,inferred,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
 1182713589,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.548,1.0
 1182739771,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.72,1.0
 1182746210,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,0.8235,10.0,,,
@@ -9681,7 +9679,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1193176868,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.735,1.0
 1193176999,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1193208255,ru,inferred,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
-1193225894,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.7586,2.0,2.0,0.972,1.0
+1193225894,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.7857,2.0,2.0,0.972,1.0
 1193259433,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.884,1.0
 1193303707,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.6471,3.0,-1.0,0.17,0.0
 1193322719,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -10244,7 +10242,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1211237195,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,1.0,0.881,1.0
 1211240886,ru,channel_language,,Russia,Sevastopol,neighbour vote,,1,neighbours,0.9583,3.0,3.0,0.948,1.0
 1211257735,uk,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.8387,2.0,2.0,0.916,1.0
-1211324529,uk,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1211324529,uk,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1211333154,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.9231,3.0,4.0,0.601,1.0
 1211370220,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.8333,2.0,0.0,0.84,1.0
 1211380125,uk,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.824,1.0
@@ -10761,7 +10759,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1227127393,ru,channel_language,,Russia,Omsk,neighbour vote,,1,neighbours,1.0,6.0,7.0,0.925,1.0
 1227191356,ru,inferred,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1227191834,ru,inferred,,Russia,Saratov,neighbour vote,,1,neighbours,0.9615,4.0,,,
-1227193726,ru,votes,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
+1227193726,ru,inferred,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
 1227195173,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1227206650,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1227253101,ru,channel_language,,Russia,Sevastopol,neighbour vote,,1,neighbours,0.7789,3.0,3.0,0.971,1.0
@@ -10782,7 +10780,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1227710122,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
 1227710387,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.926,1.0
 1227714980,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.75,3.0,3.0,0.784,1.0
-1227769643,ru,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1227769643,ru,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1227791636,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.75,2.0,,,
 1227794183,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1227806364,ru,channel_language,,Belarus,Minsk,neighbour vote,,1,neighbours,0.8919,3.0,3.0,0.966,1.0
@@ -10796,7 +10794,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1227987253,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.6035,2.0,4.0,0.813,1.0
 1227991890,ru,channel_language,,Russia,Nizhny Novgorod,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.93,1.0
 1228002277,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.9389,2.0,3.0,0.543,1.0
-1228082213,uk,channel_language,,Ukraine,Odesa,neighbour vote,,1,neighbours,0.7,2.0,0.0,0.728,1.0
+1228082213,uk,channel_language,,Ukraine,Odesa,neighbour vote,,1,neighbours,0.625,2.0,0.0,0.728,1.0
 1228133221,,,,Russia,Samara,neighbour vote,,1,neighbours,1.0,4.0,,,
 1228172711,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1228186811,ru,inferred,,Russia,Saratov,neighbour vote,,1,neighbours,1.0,4.0,,,
@@ -10896,7 +10894,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1231681209,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.865,1.0
 1231697257,ru,channel_language,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.952,1.0
 1231710925,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.6667,3.0,2.0,0.953,1.0
-1231767752,ru,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1231767752,ru,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1231774841,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.6444,3.0,1.0,0.961,1.0
 1231777349,uk,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.75,2.0,4.0,0.922,1.0
 1231799798,,,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,,,
@@ -11425,7 +11423,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1248668939,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.6777,2.0,3.0,0.971,1.0
 1248727969,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.6667,3.0,2.0,0.547,1.0
 1248737385,fa,inferred,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
-1248778209,ru,votes,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
+1248778209,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1248802175,ru,channel_language,,Russia,Yekaterinburg,neighbour vote,,1,neighbours,0.9167,5.0,3.0,0.893,1.0
 1248806051,ru,channel_language,,Russia,Krasnoyarsk,neighbour vote,,1,neighbours,1.0,7.0,7.0,0.841,1.0
 1248820106,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.885,1.0
@@ -13188,7 +13186,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1305678247,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.76,2.0,1.0,0.93,1.0
 1305685409,,,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
 1305708771,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.7838,3.0,5.0,0.798,1.0
-1305728541,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1305728541,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1305747065,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1305749203,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1305775397,,,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
@@ -13746,7 +13744,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1322500100,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.779,1.0
 1322510001,ru,inferred,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
 1322518748,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,0.696,10.0,,,
-1322538700,uk,votes,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1322538700,uk,inferred,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1322560757,,,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
 1322600005,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.841,1.0
 1322607357,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.768,1.0
@@ -13906,7 +13904,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1326801557,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1326851654,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.856,1.0
 1326929108,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.68,3.0,1.0,0.789,1.0
-1326958434,ru,votes,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1326958434,ru,inferred,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1326997366,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.629,1.0
 1327038304,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.878,1.0
 1327069461,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -14096,7 +14094,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1332415597,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.9722,3.0,4.0,0.741,1.0
 1332430482,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,5.0,0.741,1.0
 1332489519,uk,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.755,1.0
-1332510851,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1332510851,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1332521041,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.79,1.0
 1332554752,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.769,1.0
 1332650395,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.881,1.0
@@ -14234,7 +14232,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1336800105,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.86,1.0
 1336806291,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1336828571,ru,inferred,,Russia,Saratov,neighbour vote,,1,neighbours,1.0,4.0,,,
-1336831554,ru,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1336831554,ru,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1336843131,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.8571,3.0,2.0,0.837,1.0
 1336845263,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.8,3.0,2.0,0.876,1.0
 1336872157,ru,channel_language,,Russia,Samara,neighbour vote,,1,neighbours,1.0,4.0,2.0,0.876,1.0
@@ -14600,6 +14598,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1347922145,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1347957601,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.912,1.0
 1347972366,,,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
+1348027946,ru,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1348104905,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,0.625,3.0,,,
 1348140068,ru,inferred,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1348168293,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.913,3.0,4.0,0.819,1.0
@@ -15023,7 +15022,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1360934960,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,0.6667,3.0,,,
 1361004013,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.588,1.0
 1361046192,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,0.75,10.0,,,
-1361120979,ru,votes,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
+1361120979,ru,inferred,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1361122934,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.75,3.0,4.0,0.797,1.0
 1361125124,ru,channel_language,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.919,1.0
 1361127898,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.88,2.0,3.0,0.954,1.0
@@ -16090,7 +16089,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1394066686,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1394073621,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.875,3.0,2.0,0.821,1.0
 1394079363,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
-1394092619,ru,votes,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
+1394092619,ru,inferred,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
 1394112033,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.815,1.0
 1394114054,ru,channel_language,,Russia,Voronezh,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.894,1.0
 1394138523,ru,inferred,,Russia,Samara,neighbour vote,,1,neighbours,1.0,4.0,,,
@@ -16925,7 +16924,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1421035004,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.834,1.0
 1421063464,,,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,,,
 1421099668,ru,channel_language,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,8.0,0.503,1.0
-1421125476,ru,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.9512,2.0,,,
+1421125476,ru,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.9512,2.0,,,
 1421138064,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.961,1.0
 1421140678,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,0.8889,3.0,3.0,0.732,1.0
 1421151855,,,,Russia,Moscow,neighbour vote,,1,neighbours,0.75,3.0,,,
@@ -17487,7 +17486,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1439021168,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,0.6768,3.0,4.0,0.881,1.0
 1439026649,ru,channel_language,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.956,1.0
 1439057993,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.832,1.0
-1439073999,ru,votes,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
+1439073999,ru,inferred,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1439108563,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.9231,3.0,5.0,0.921,1.0
 1439130642,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.849,1.0
 1439217003,ru,channel_language,,Russia,Yekaterinburg,neighbour vote,,1,neighbours,1.0,5.0,5.0,0.856,1.0
@@ -17626,7 +17625,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1443271595,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1443309542,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,0.8,3.0,,,
 1443314812,ru,channel_language,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.766,1.0
-1443326813,ru,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1443326813,ru,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1443361317,ru,channel_language,,Russia,Krasnoyarsk,neighbour vote,,1,neighbours,1.0,7.0,7.0,0.91,1.0
 1443380456,ru,channel_language,,Russia,Kazan,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.943,1.0
 1443460048,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -18112,7 +18111,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1458725637,ru,channel_language,,Russia,Voronezh,neighbour vote,,1,neighbours,0.7901,3.0,4.0,0.521,1.0
 1458735416,,,,Iran,Tehran,neighbour vote,,1,neighbours,1.0,3.5,,,
 1458753650,,,,Russia,Irkutsk,neighbour vote,,1,neighbours,1.0,8.0,,,
-1458790505,ru,votes,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
+1458790505,ru,inferred,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
 1458818069,ru,channel_language,,Russia,Volgograd,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.941,1.0
 1458927456,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1458970360,,,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -18159,7 +18158,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1459920942,ru,channel_language,,Russia,Ufa,neighbour vote,,1,neighbours,1.0,5.0,3.0,0.755,1.0
 1459934179,ru,inferred,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.8333,2.0,,,
 1459936210,,,,Russia,Irkutsk,neighbour vote,,1,neighbours,1.0,8.0,,,
-1459964501,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1459964501,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1459966614,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.625,3.0,-2.0,0.241,0.0
 1460025048,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.96,3.0,1.0,0.689,1.0
 1460033413,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.9362,3.0,3.0,0.952,1.0
@@ -18238,7 +18237,6 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1462458957,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1462480933,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.806,1.0
 1462521148,ru,inferred,,Russia,Tyumen,neighbour vote,,1,neighbours,1.0,5.0,,,
-1462538106,ru,channel_language,,Ukraine,Odesa,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.912,1.0
 1462611998,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.91,1.0
 1462613147,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.7143,3.0,2.0,0.731,1.0
 1462647810,ru,channel_language,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.774,1.0
@@ -18505,7 +18503,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1471590862,,,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1471614617,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.915,1.0
 1471643826,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.837,1.0
-1471674681,ru,votes,,Russia,Moscow,neighbour vote,,1,neighbours,0.75,3.0,,,
+1471674681,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,0.75,3.0,,,
 1471702051,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1471731381,,,,Russia,Volgograd,neighbour vote,,1,neighbours,1.0,3.0,,,
 1471763263,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.397,1.0
@@ -18515,7 +18513,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1471858407,,,,Russia,Volgograd,neighbour vote,,1,neighbours,1.0,3.0,,,
 1471864090,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,0.64,10.0,,,
 1471880222,ru,channel_language,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.934,1.0
-1471893534,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.6957,2.0,3.0,0.966,1.0
+1471893534,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.7191,2.0,3.0,0.966,1.0
 1471939279,ru,inferred,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
 1472005834,,,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
 1472122811,ru,inferred,,Russia,Sevastopol,neighbour vote,,1,neighbours,1.0,3.0,,,
@@ -18830,7 +18828,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1483601477,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.764,1.0
 1483613192,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.917,1.0
 1483614343,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
-1483636896,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1483636896,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1483645515,,,,Russia,Volgograd,neighbour vote,,1,neighbours,1.0,3.0,,,
 1483652045,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.892,1.0
 1483795331,uk,channel_language,,Ukraine,Luhansk,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.956,1.0
@@ -18862,7 +18860,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1484739161,,,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
 1484749265,ru,inferred,,Russia,Yekaterinburg,neighbour vote,,1,neighbours,1.0,5.0,,,
 1484806693,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
-1484827464,uk,votes,,Ukraine,Lviv,neighbour vote,,1,neighbours,0.9333,2.0,,,
+1484827464,uk,inferred,,Ukraine,Lviv,neighbour vote,,1,neighbours,0.9333,2.0,,,
 1484850602,ru,channel_language,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,9.0,0.907,1.0
 1484865071,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.569,1.0
 1484896251,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.8182,2.0,4.0,0.899,1.0
@@ -19567,7 +19565,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1507702926,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1507724781,ru,inferred,,Russia,Moscow,neighbour vote,,1,neighbours,0.6667,3.0,,,
 1507740379,,,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
-1507759110,ru,votes,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
+1507759110,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
 1507801227,,,,Russia,Krasnodar,neighbour vote,,1,neighbours,1.0,3.0,,,
 1507811077,,,,Belarus,Minsk,neighbour vote,,1,neighbours,1.0,3.0,,,
 1507819619,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,1.0,0.435,1.0
@@ -20078,7 +20076,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1523401438,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.9862,3.0,5.0,0.65,1.0
 1523405999,ru,channel_language,,Russia,Chelyabinsk,neighbour vote,,1,neighbours,1.0,5.0,6.0,0.544,1.0
 1523422240,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.481,1.0
-1523454586,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1523454586,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1523480577,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,4.0,0.795,1.0
 1523481502,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.897,1.0
 1523526618,ru,channel_language,,Russia,Irkutsk,neighbour vote,,1,neighbours,1.0,8.0,10.0,0.729,1.0
@@ -21011,7 +21009,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1553007880,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.599,1.0
 1553049574,ru,channel_language,,Russia,Tyumen,neighbour vote,,1,neighbours,1.0,5.0,6.0,0.687,1.0
 1553061055,ru,inferred,,Russia,Volgograd,neighbour vote,,1,neighbours,1.0,3.0,,,
-1553194191,ru,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1553194191,ru,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1553208200,,,,Russia,Ufa,neighbour vote,,1,neighbours,1.0,5.0,,,
 1553220768,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.843,1.0
 1553272467,ru,channel_language,,Russia,Irkutsk,neighbour vote,,1,neighbours,1.0,8.0,7.0,0.739,1.0
@@ -21510,7 +21508,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1569065297,ru,channel_language,,Ukraine,Luhansk,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.854,1.0
 1569078289,,,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
 1569156283,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.9,1.0
-1569196899,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1569196899,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1569230825,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,4.0,0.926,1.0
 1569251497,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.596,1.0
 1569351349,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.835,1.0
@@ -21546,7 +21544,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1570427433,ru,channel_language,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,9.0,0.715,1.0
 1570553091,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.878,3.0,5.0,0.798,1.0
 1570575961,ru,inferred,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,,,
-1570595711,ru,votes,,Russia,Samara,neighbour vote,,1,neighbours,0.9333,4.0,,,
+1570595711,ru,inferred,,Russia,Samara,neighbour vote,,1,neighbours,0.9333,4.0,,,
 1570638697,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.7143,3.0,2.0,0.733,1.0
 1570669814,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.9174,2.0,2.0,0.845,1.0
 1570683788,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.903,1.0
@@ -23049,7 +23047,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1616044588,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,4.0,0.659,1.0
 1616050485,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.902,1.0
 1616050924,ru,inferred,,Russia,Vladivostok,neighbour vote,,1,neighbours,1.0,10.0,,,
-1616052141,ru,votes,,Ukraine,Kherson,neighbour vote,,1,neighbours,0.8,2.0,,,
+1616052141,ru,inferred,,Ukraine,Kherson,neighbour vote,,1,neighbours,0.8,2.0,,,
 1616053659,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.749,1.0
 1616064222,ru,inferred,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
 1616074590,,,,Ukraine,Luhansk,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -23162,7 +23160,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1618836059,ru,channel_language,,Ukraine,Donetsk,neighbour vote,,1,neighbours,0.9286,2.0,1.0,0.948,1.0
 1618861490,ru,channel_language,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.668,1.0
 1618867159,ru,channel_language,,Russia,Krasnoyarsk,neighbour vote,,1,neighbours,1.0,7.0,6.0,0.816,1.0
-1618903659,ru,votes,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
+1618903659,ru,inferred,,Ukraine,Kherson,neighbour vote,,1,neighbours,1.0,2.0,,,
 1618926774,ru,channel_language,,Russia,Sevastopol,neighbour vote,,1,neighbours,0.9091,3.0,2.0,0.725,1.0
 1618929534,,,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,,,
 1618931758,,,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
@@ -26814,7 +26812,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1711566030,,,,Russia,Voronezh,neighbour vote,,1,neighbours,1.0,3.0,,,
 1711569914,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.831,1.0
 1711586236,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,3.0,0.872,1.0
-1711587437,uk,votes,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1711587437,uk,inferred,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1711607325,ru,channel_language,,Russia,Krasnoyarsk,neighbour vote,,1,neighbours,0.625,7.0,5.0,0.871,1.0
 1711616739,,,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,,,
 1711640059,ru,channel_language,,Russia,Kazan,neighbour vote,,1,neighbours,0.8571,3.0,4.0,0.735,1.0
@@ -27790,7 +27788,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1737593506,,,,Russia,Omsk,neighbour vote,,1,neighbours,1.0,6.0,,,
 1737601523,ru,channel_language,,Russia,Voronezh,neighbour vote,,1,neighbours,1.0,3.0,3.0,0.82,1.0
 1737606002,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,2.0,0.475,1.0
-1737641564,uk,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1737641564,uk,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1737654153,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.837,1.0
 1737668709,ru,channel_language,,Russia,Vladivostok,neighbour vote,,1,neighbours,0.75,10.0,11.0,0.736,1.0
 1737724614,ru,channel_language,,Ukraine,Luhansk,neighbour vote,,1,neighbours,0.6311,2.0,3.0,0.969,1.0
@@ -28779,7 +28777,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1761250839,ru,channel_language,,Russia,Moscow,neighbour vote,,1,neighbours,0.6259,3.0,2.0,0.594,1.0
 1761270658,ru,channel_language,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,9.0,0.861,1.0
 1761287717,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,,,
-1761295633,ru,votes,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1761295633,ru,inferred,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1761312781,,,,Russia,Omsk,neighbour vote,,1,neighbours,1.0,6.0,,,
 1761344970,ru,channel_language,,Russia,Khabarovsk,neighbour vote,,1,neighbours,1.0,10.0,10.0,0.901,1.0
 1761346291,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,0.8889,2.0,1.0,0.892,1.0
@@ -30777,7 +30775,7 @@ channel_id,language,language_origin,language_basis,country,city,evidence,matched
 1805208975,,,,Russia,Rostov-on-Don,neighbour vote,,1,neighbours,1.0,3.0,,,
 1805250471,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.51,1.0
 1805260823,,,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,,,
-1805268315,ru,votes,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
+1805268315,ru,inferred,,Ukraine,Lviv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1805347287,,,,Ukraine,Kyiv,neighbour vote,,1,neighbours,1.0,2.0,,,
 1805393483,ru,channel_language,,Russia,Saint Petersburg,neighbour vote,,1,neighbours,1.0,3.0,1.0,0.762,1.0
 1805446596,ru,channel_language,,Ukraine,Kharkiv,neighbour vote,,1,neighbours,1.0,2.0,2.0,0.946,1.0

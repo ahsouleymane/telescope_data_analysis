@@ -1861,6 +1861,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1666702763,ru,channel_language,,Russia,Krasnodar,title,краснодар,1,НЕ КРАСНОДАР
 1666674078,ru,inferred,,Russia,Omsk,title,омск,1,Омск против войны!
 1666296283,uk,channel_language,,Ukraine,Kherson,title,херсон,1,Європейська Солідарність Херсон
+1666236124,uk,inferred,,Ukraine,Kharkiv,title,харьков,1,Чили и Ко Харьков 👁
 1665872098,ru,inferred,,Russia,Khabarovsk,title,khabarovsk,1,Khabarovsk Channel
 1665841727,ru,channel_language,,Russia,Volgograd,title,волгоградскои,1,ЦУР Волгоградской области
 1665747877,ru,channel_language,,Russia,Irkutsk,title,иркутскии,1,Иркутский Зоопарк
@@ -3792,6 +3793,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1205938014,ru,channel_language,,Russia,Khabarovsk,title,хабаровск,1,ХАБАРОВСК
 1205864618,ru,channel_language,,Russia,Moscow,title,moscow,1,Baza Moscow
 1205805229,ru,channel_language,,Russia,Moscow,title,москва,1,Москва | Новости
+1205560157,it,inferred,,Italy,Rome,title,roma,1,Консотдел Посольства РФ в Италии / Consolato russo a Roma
 1204432361,ru,channel_language,,Russia,Saint Petersburg,title,спб,1,Патрульный СПб
 1204172759,ru,channel_language,,Russia,Irkutsk,title,иркутск,1,Альфа - Омега. Иркутск.
 1203907155,ru,channel_language,,Russia,Saint Petersburg,title,санкт-петербургу,1,ГСУ СК России по Санкт-Петербургу
@@ -4065,6 +4067,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1136670455,ru,inferred,,Russia,Saint Petersburg,title,санкт-петербург,1,Санкт-Петербург
 1136350086,ru,channel_language,,Russia,Saint Petersburg,title,санкт-петербург,1,Экстренный вызов Санкт-Петербург
 1136068309,uk,channel_language,,Ukraine,Kyiv,title,kyiv,1,333.kyiv.ua - Магазин військового одягу
+1135881062,en,title_language,,UK,London,title,london,1,London is the capital of...
 1135622149,ru,channel_language,,Russia,Irkutsk,title,иркутск,1,Говорит Иркутск 📢
 1135619236,ru,channel_language,,Russia,Krasnodar,title,краснодар,1,ЗверЮга - поиск животных Краснодар потеряшки
 1135354554,ru,channel_language,,Russia,Moscow,username,moscow,1,Музей-заповедник «Коломенское»
@@ -4825,6 +4828,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1102127852,en,title_language,,UK,London,title,london,1,BAL vs JAC London trip online
 1099297200,ru,channel_language,,Russia,Moscow,title,москвы,1,МСУ Москвы
 1084609357,ru,inferred,,Russia,Saint Petersburg,title,санкт-петербурга,1,Интересные события Санкт-Петербурга
+1083633799,uk,title_language,,Ukraine,Kyiv,title,киів,1,Підслухано у водіїв|Київ
 1073306852,ru,channel_language,,Russia,Volgograd,title,волгоград,1,"ФК ""Ротор"" Волгоград"
 1070677451,fa,inferred,,Iran,Tehran,title,تهران,1,پارک علم و فناوری دانشگاه تهران
 1066527455,fa,channel_language,,Iran,Isfahan,title,اصفهان,1,ذوب‌آهن اصفهان
@@ -5055,6 +5059,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1412001101,ru,inferred,,Russia,Saint Petersburg,title,петербурга,1,Наблюдатели Петербурга
 1408079020,en,channel_language,,Australia,Melbourne,title,melbourne,1,😀🇦🇺 [Updates] Melbourne Freedom Rally [Sun 31st Dec - Elwood Pier - 2:00pm]
 1406802670,ru,inferred,,Russia,Yekaterinburg,title,екатеринбург,1,EVENT MEDIA Екатеринбург
+1393960662,uk,title_language,,Ukraine,Dnipro,username,dnipro,1,ХДніпро 🇺🇦
 1393552508,ru,channel_language,,Russia,Moscow,title,москвы,1,Открытия и закрытия ресторанов Москвы
 1392006906,ru,inferred,,Russia,Samara,username,samara,1,Родная
 1391704493,ru,inferred,,Russia,Moscow,title,москвы,1,Сообщество предпринимателей Москвы
@@ -5142,6 +5147,7 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1235207113,ru,inferred,,Russia,Kazan,title,казань,1,Кричу Казань Набережные челны
 1232580284,ru,inferred,,Russia,Tyumen,title,тюмень,1,КПРФ Тюмень ☭
 1232081133,ru,channel_language,,Ukraine,Luhansk,title,луганская,1,Вознесенский мон-рь. Луганская епархия.
+1230652187,uk,inferred,,Ukraine,Kharkiv,title,харьков,1,Наш Дом - Харьков. Команда Михаила Добкина
 1230094146,ru,inferred,,Russia,Chelyabinsk,title,челябинскои,1,КСП Челябинской области
 1229524937,ru,inferred,,Russia,Tyumen,title,tyumen,1,Open Russia Tyumen News
 1228235187,ru,channel_language,,Russia,Volgograd,title,волгоградскои,1,"Поисковый отряд ""ЛизаАлерт"" Волгоградской области"
@@ -5719,14 +5725,6 @@ channel_id,language,language_source,language_basis,country,city,field,matched_te
 1004146553,uk,channel_language,,Ukraine,Kyiv,title,киів,1,Київ Автомобільний
 1000429582,fa,inferred,,Iran,Tehran,title,تهران,1,شهر سالم تهران
 1980839608,ru,channel_language,,Russia,Saint Petersburg,title,петербург,1,Детская афиша | Петербург
-1666236124,uk,votes,share,Ukraine,Kharkiv,title,харьков,1,Чили и Ко Харьков 👁
 1567499751,it,votes,only candidate,Italy,Rome,title,roma,1,Casa Russa a Roma
-1468152053,uk,votes,only candidate,Ukraine,Mariupol,title,мариуполь,1,Мариуполь | Super Marik 🇺🇦
-1205560157,it,votes,only candidate,Italy,Rome,title,roma,1,Консотдел Посольства РФ в Италии / Consolato russo a Roma
 1057074035,uk,votes,only candidate,Ukraine,Kyiv,title,киево,1,Киево-Печерская Лавра
-1477367974,uk,votes,only candidate,Ukraine,Odesa,username,odessa,1,Еврейский портной
-1348027946,uk,votes,only candidate,Ukraine,Mariupol,title,mariupol,1,AntiKugut Mariupol_AZOV
 1345731226,uk,votes,only candidate,Ukraine,Odesa,title,одесса,1,Черный список Одесса
-1083633799,uk,votes,only candidate,Ukraine,Kyiv,title,киів,1,Підслухано у водіїв|Київ
-1393960662,uk,votes,only candidate,Ukraine,Dnipro,username,dnipro,1,ХДніпро 🇺🇦
-1230652187,uk,votes,share,Ukraine,Kharkiv,title,харьков,1,Наш Дом - Харьков. Команда Михаила Добкина

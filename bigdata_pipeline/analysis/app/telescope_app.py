@@ -1,4 +1,4 @@
-"""TeleScope v2 - Streamlit viewer and general report of the analysis (themes 1 to 5).
+"""TeleScope Data Analysis - Streamlit viewer and general report of the analysis (themes 1 to 5).
 
 Read-only: the app reads the CSV / PNG / README files already written in
 bigdata_pipeline/analysis/ and the Parquet datasets of telescope_pipeline_files/, and recomputes nothing.
@@ -20,6 +20,8 @@ import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
 
+from telescope_overview import page_overview
+from telescope_detail import DETAIL, DETAIL_BY_THEME, detail_text
 from telescope_captions import HEADLINES, describe, generic_caption, title_of
 from telescope_catalog import (FORMULAS, GLOBAL_LIMITS, LEVEL_NAMES, flagged_channels, PARQUET_INFO, REFERENCES, TABLE_INFO, THEME_TEXT, describe_parquet, describe_table,
                                discover_parquets, fmt_bytes, parquet_info, parquet_preview)
@@ -44,6 +46,9 @@ PIPELINE_KPI = [
     ("kpi_relays", "31 705 915"), ("kpi_nodes", "267 518"),
     ("kpi_pairs", "2 733 450"), ("kpi_lots", "25"),
 ]
+# measured execution times in seconds (host machine, 30 Nov 2026; job1 from the logs)
+TIMINGS = [("job1", 24428), ("job1b", 3862), ("job2", 226), ("job3", 102), ("job4", 73), ("job5", 258), ("job6", 2008),
+           ("theme1", 268), ("theme2", 41), ("theme3", 177), ("theme4", 468), ("theme5", 27308)]
 MAX_ROWS_SHOWN = 2000
 TIME_HINTS = re.compile(r"year|annee|month|mois|date|period|quarter", re.I)
 ID_HINTS = re.compile(r"(^id$|_id$|^channel|^source$|^name$|^file|community|cluster|^rank|^index)", re.I)
@@ -62,12 +67,12 @@ TEXT = {
     "theme3_title": {"fr": "Thème 3 — Traçabilité jusqu'à la source", "en": "Theme 3 — Traceability to the source",
                      "ru": "Тема 3 — Прослеживаемость до источника"},
     "theme1_intro": {
-        "fr": "Leiden (méthode principale) et Infomap (comparaison) sur le graphe de transferts entre canaux, "
-              "avec stabilité, courbe de résolution et évolution annuelle.",
-        "en": "Leiden (main method) and Infomap (comparison) on the channel-to-channel forwarding graph, "
-              "with stability, resolution curve and yearly evolution.",
-        "ru": "Leiden (основной метод) и Infomap (для сравнения) на графе пересылок между каналами: "
-              "устойчивость, кривая разрешения и динамика по годам."},
+        "fr": "Méthode de Leiden sur le graphe de transferts entre canaux, avec stabilité, courbe de résolution "
+              "et évolution annuelle.",
+        "en": "Leiden method on the channel-to-channel forwarding graph, with stability, resolution curve "
+              "and yearly evolution.",
+        "ru": "Метод Leiden на графе пересылок между каналами: устойчивость, кривая разрешения "
+              "и динамика по годам."},
     "theme2_intro": {
         "fr": "Pureté, homophilie, flux entre langues, canaux-ponts, activité et inférence de la langue "
               "des canaux inconnus.",
@@ -91,20 +96,41 @@ TEXT = {
               "and the rise of fast relays. These measures describe behaviour, not intent.",
         "ru": "Нетипичное поведение распространения: мгновенные пересылки, один источник, координированные группы каналов "
               "и рост быстрых пересылок. Эти меры описывают поведение, а не намерения."},
+    "detail_title": {"fr": "Explication détaillée", "en": "Detailed explanation", "ru": "Подробное объяснение"},
+    "detail_fallback": {"fr": "", "en": "(detailed explanations are available in French and Russian; French shown)",
+                        "ru": ""},
+    "detail_section": {"fr": "Graphes et cartes de la section, en détail", "en": "Charts and maps of this section, in detail",
+                       "ru": "Графики и карты раздела подробно"},
+    "report_fallback": {"fr": "", "en": "The report text is available in French and Russian; the French version is shown.", "ru": ""},
+    "fig_missing": {"fr": "Figure introuvable : {name} (relancer l'analyse du thème correspondant).",
+                    "en": "Figure not found: {name} (run the corresponding theme analysis).",
+                    "ru": "Рисунок не найден: {name} (запустите анализ соответствующей темы)."},
+    "timings_title": {"fr": "Temps d'exécution mesurés", "en": "Measured execution times", "ru": "Измеренное время выполнения"},
+    "timings_note": {"fr": "Mesures du 30 novembre 2026 sur la machine hôte, à partir des données nettoyées, étape par étape. "
+                           "Le total des jobs 1b à 6 est la somme des durées. Le job 1 (nettoyage) est tiré des journaux.",
+                     "en": "Measured on 30 November 2026 on the host machine, from the cleaned data, step by step. "
+                           "The total of jobs 1b to 6 is the sum of the durations. Job 1 (cleaning) comes from the logs.",
+                     "ru": "Замеры от 30 ноября 2026 на хост-машине, от очищенных данных, шаг за шагом. "
+                           "Итог jobs 1b–6 — сумма длительностей. Job 1 (очистка) взят из журналов."},
+    "timings_step": {"fr": "Étape", "en": "Step", "ru": "Этап"},
+    "timings_sec": {"fr": "Secondes", "en": "Seconds", "ru": "Секунды"},
+    "timings_hms": {"fr": "Durée", "en": "Duration", "ru": "Длительность"},
+    "timings_total": {"fr": "Total jobs 1b à 6", "en": "Total jobs 1b to 6", "ru": "Итого jobs 1b–6"},
+    "page_overview": {"fr": "Vue d'ensemble", "en": "Overview", "ru": "Обзор"},
     "page_report": {"fr": "Rapport général", "en": "General report", "ru": "Общий отчёт"},
     "page_catalog": {"fr": "Catalogue des fichiers", "en": "File catalogue", "ru": "Каталог файлов"},
-    "report_title": {"fr": "TeleScope v2 — Rapport général", "en": "TeleScope v2 — General report",
-                     "ru": "TeleScope v2 — Общий отчёт"},
+    "report_title": {"fr": "Analyse de la diffusion de l'information dans le réseau de canaux Telegram : un pipeline de traitement de données massives sous PySpark",
+                     "en": "Analysis of information diffusion in the Telegram channel network: a big-data processing pipeline in PySpark",
+                     "ru": "Анализ распространения информации в сети каналов Telegram: конвейер обработки больших данных на PySpark"},
     "report_intro": {
-        "fr": "Cette application est le rapport du projet : elle présente, thème par thème, ce qui a été cherché, comment, "
-              "ce qui en ressort (chiffres lus dans les fichiers produits) et jusqu'où on peut s'y fier. "
-              "Chaque graphe, chaque carte, chaque tableau CSV et chaque jeu de données Parquet est décrit.",
-        "en": "This application is the project report: for each theme it shows what was looked for, how, what comes out of it "
-              "(figures read from the files produced) and how far it can be trusted. "
-              "Every chart, map, CSV table and Parquet dataset is described.",
-        "ru": "Это приложение — отчёт по проекту: по каждой теме показано, что искали, как, что получилось "
-              "(цифры читаются из созданных файлов) и насколько этому можно доверять. "
-              "Описан каждый график, карта, CSV-таблица и набор данных Parquet."},
+        "fr": "Cette page reproduit le rapport complet du projet, section par section. Dans les résultats, chaque graphe et chaque carte "
+              "est expliqué en détail : ce qu'il montre, comment le lire et ce qu'on y observe. Les figures sont lues dans les "
+              "fichiers produits par les analyses.",
+        "en": "This page reproduces the full project report, section by section. In the results, every chart and map "
+              "is explained in detail: what it shows, how to read it and what it reveals. Figures are read from the files "
+              "produced by the analyses.",
+        "ru": "Эта страница воспроизводит полный отчёт по проекту по разделам. В результатах каждый график и каждая карта "
+              "подробно объяснены: что показано, как читать и что видно. Рисунки читаются из файлов, созданных анализами."},
     "report_howto": {
         "fr": "Chaque page thème a cinq onglets : **Synthèse** (objectif, méthode, résultats chiffrés, limites), **Graphes**, "
               "**Tableaux**, **Cartes** (thème 4) et **Fichiers** (pourquoi chaque fichier existe et ce qu'il contient).",
@@ -378,6 +404,23 @@ def page_pipeline() -> None:
         for col, (label_key, value) in zip(cols, PIPELINE_KPI[i:i + 4]):
             col.metric(tr(label_key), value)
     st.caption(tr("pipeline_note"))
+    timings_block()
+
+
+def hms(sec: int) -> str:
+    h, rem = divmod(int(sec), 3600)
+    m, sc = divmod(rem, 60)
+    return f"{h} h {m:02d} min {sc:02d} s" if h else (f"{m} min {sc:02d} s" if m else f"{sc} s")
+
+
+def timings_block() -> None:
+    """Table of the measured execution times; the total of jobs 1b to 6 is computed from the rows."""
+    st.markdown(f"#### {tr('timings_title')}")
+    rows = [{tr("timings_step"): k, tr("timings_sec"): v, tr("timings_hms"): hms(v)} for k, v in TIMINGS]
+    total = sum(v for k, v in TIMINGS if k.startswith("job") and k != "job1")
+    rows.insert(7, {tr("timings_step"): tr("timings_total"), tr("timings_sec"): total, tr("timings_hms"): hms(total)})
+    st.dataframe(pd.DataFrame(rows), hide_index=True)
+    st.caption(tr("timings_note"))
 
 
 def table_view(files: dict[str, Path], key: str) -> None:
@@ -460,6 +503,20 @@ def file_card(stem: str, get_table) -> None:
         st.caption(tr("undocumented"))
 
 
+def detail_block(stem: str, get_table) -> None:
+    """Detailed explanation of a chart or map (what it shows, how to read it, what is observed); short caption if none."""
+    text = detail_text(stem, LANG)
+    if not text:
+        caption_block(stem, get_table)
+        return
+    if LANG not in DETAIL.get(stem, {}) and tr("detail_fallback"):
+        st.caption(tr("detail_fallback"))
+    st.markdown(text)
+    what, facts = describe(stem, LANG, get_table)
+    if facts:
+        st.markdown(f"**{tr('key_figures')} :** {facts}" if LANG == "fr" else f"**{tr('key_figures')}:** {facts}")
+
+
 def figures_view(fig_dirs: list[Path], get_table) -> None:
     pngs = [(d, p) for d in fig_dirs if d.is_dir() for p in sorted(d.glob("*.png"))]
     if not pngs:
@@ -472,8 +529,8 @@ def figures_view(fig_dirs: list[Path], get_table) -> None:
                 st.markdown(read_text(readme))
     for _, p in pngs:
         st.markdown(f"#### {title_of(p.stem, LANG)}")
-        caption_block(p.stem, get_table)
         st.image(str(p), width=1000)
+        detail_block(p.stem, get_table)
 
 
 def maps_view(map_dir: Path, get_table) -> None:
@@ -485,9 +542,9 @@ def maps_view(map_dir: Path, get_table) -> None:
     names = {p.stem: p for p in maps}
     choice = st.selectbox(tr("map_choice"), list(names), format_func=lambda k: title_of(k, LANG), key="map_choice")
     path = names[choice]
-    caption_block(choice, get_table)
     html = read_text(path)
     components.html(html, height=800, scrolling=False)
+    detail_block(choice, get_table)
     st.download_button(tr("dl_map"), html.encode("utf-8"), file_name=path.name, mime="text/html", key="map_dl")
 
 
@@ -673,21 +730,92 @@ def page_theme(page_id: str, analysis: Path, data_dir: Path) -> None:
         files_view(files, parquets, key)
 
 
+REPORT_DIR = Path(__file__).resolve().parent
+IMG_RE = re.compile(r"^!\[(.*?)\]\((.+?)\)\s*$")
+SECTION_RE = re.compile(r"^##\s+12\.(\d)\.")
+
+
+def find_figure(stem: str, analysis: Path) -> Path | None:
+    for d in (analysis / "figures").rglob(f"{stem}.png"):
+        return d
+    return None
+
+
+def find_map(stem: str, analysis: Path) -> Path | None:
+    for d in (analysis / "figures").rglob(f"{stem}.html"):
+        return d
+    return None
+
+
+def theme_detail_section(pid: str, analysis: Path) -> None:
+    """Every chart and map of a theme with its detailed explanation (figures read from the analysis folder)."""
+    stems = list(DETAIL_BY_THEME.get(pid, {}))
+    if not stems:
+        return
+    _, files = theme_files(pid, analysis)
+    get_table = get_table_factory(files)
+    st.markdown(f"##### {tr('detail_section')}")
+    for stem in stems:
+        st.markdown(f"###### {title_of(stem, LANG)}")
+        if stem.startswith("map_"):
+            p = find_map(stem, analysis)
+            if p is None:
+                st.error(tr("fig_missing", name=f"{stem}.html"))
+            else:
+                components.html(read_text(p), height=700, scrolling=False)
+        else:
+            p = find_figure(stem, analysis)
+            if p is None:
+                st.error(tr("fig_missing", name=f"{stem}.png"))
+            else:
+                st.image(str(p), width=1000)
+        detail_block(stem, get_table)
+
+
+def render_report(analysis: Path) -> None:
+    """Report text (Markdown, by section); after each theme of the results section, its charts and maps in detail."""
+    lang = LANG if (REPORT_DIR / f"report_{LANG}.md").is_file() else "fr"
+    if lang != LANG:
+        st.info(tr("report_fallback"))
+    lines = (REPORT_DIR / f"report_{lang}.md").read_text(encoding="utf-8").splitlines()
+    buf: list[str] = []
+    current: str | None = None             # theme id of the results subsection being rendered
+
+    def flush() -> None:
+        if buf:
+            st.markdown("\n".join(buf))
+            buf.clear()
+
+    for line in lines:
+        if line.startswith("#"):
+            flush()
+            if current:
+                theme_detail_section(current, analysis)
+                current = None
+            m = SECTION_RE.match(line)
+            if m:
+                current = f"theme{m.group(1)}"
+        m = IMG_RE.match(line.strip())
+        if m:
+            flush()
+            path = REPORT_DIR / m.group(2)
+            if path.is_file():
+                st.image(str(path), caption=m.group(1) or None, width=900)
+            else:
+                st.error(tr("fig_missing", name=m.group(2)))
+            continue
+        buf.append(line)
+    flush()
+    if current:
+        theme_detail_section(current, analysis)
+
+
 def page_report(analysis: Path, data_dir: Path) -> None:
     st.title(tr("report_title"))
     st.write(tr("report_intro"))
-    st.markdown(tr("report_howto"))
+    render_report(analysis)
+    st.header(tr("page_pipeline"))
     page_pipeline()
-    for pid in THEMES:
-        st.header(tr(f"{pid}_title"))
-        text_block(pid)
-        with st.expander(tr("formulas")):
-            formulas_block(pid)
-        _, files = theme_files(pid, analysis)
-        headline_block(pid, get_table_factory(files))
-        st.markdown(f"**{tr('limits')}.** {THEME_TEXT[pid]['limits'][LANG]}")
-    st.header(tr("global_limits"))
-    st.write(GLOBAL_LIMITS[LANG])
     st.header(tr("references"))
     for r in REFERENCES:
         st.markdown(f"- {r}")
@@ -705,19 +833,22 @@ def page_catalog(analysis: Path, data_dir: Path) -> None:
 
 def main() -> None:
     global LANG
-    st.set_page_config(page_title="TeleScope v2", layout="wide")
+    st.set_page_config(page_title="TeleScope Data Analysis", layout="wide")
     args = parse_args()
-    st.sidebar.title("TeleScope v2")
+    st.sidebar.title("TeleScope Data Analysis")
     LANG = st.sidebar.selectbox("Language / Langue / Язык", list(LANGS), format_func=LANGS.get)
     analysis = Path(st.sidebar.text_input(tr("analysis_dir"), args.analysis)).expanduser()
     data_dir = Path(st.sidebar.text_input(tr("data_dir"), args.data)).expanduser()
-    page_ids = ["report", "pipeline"] + list(THEMES) + ["catalog"]
-    names = {"report": tr("page_report"), "pipeline": tr("page_pipeline"), "catalog": tr("page_catalog")}
+    page_ids = ["overview", "pipeline"] + list(THEMES) + ["catalog", "report"]
+    names = {"overview": tr("page_overview"), "report": tr("page_report"), "pipeline": tr("page_pipeline"),
+             "catalog": tr("page_catalog")}
     page = st.sidebar.radio(tr("page"), page_ids, format_func=lambda p: names.get(p) or tr(f"{p}_title"))
-    if not analysis.is_dir() and page not in ("pipeline",):
+    if not analysis.is_dir() and page not in ("pipeline", "overview"):
         st.error(tr("no_dir", path=analysis))
         return
-    if page == "report":
+    if page == "overview":
+        page_overview(LANG, PIPELINE_KPI, tr)
+    elif page == "report":
         page_report(analysis, data_dir)
     elif page == "pipeline":
         page_pipeline()

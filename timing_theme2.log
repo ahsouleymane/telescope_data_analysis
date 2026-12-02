@@ -1,0 +1,20 @@
+docker compose run --rm telescope    python3 bigdata_pipeline/analysis/language_analysis_v2.py
+reading data
+  languages: 69,548 channels with a language (1,501 rows without)
+  267,518 channels in the partition, 822 communities
+  graph: 267,518 channels, 2,733,450 links; 69,213 with a known language
+  wrote community_language_purity/ (822 rows)
+  wrote language_summary/ (21 rows)
+  wrote language_homophily/ (47 rows)
+  wrote language_flows/ (30 rows)
+  wrote language_spread/ (14 rows)
+  wrote inference_accuracy/ (7 rows)
+  wrote channel_language_inferred/ (194,371 rows)
+  wrote channel_language_votes/ (1,662 rows)
+  wrote language_yearly/ (9 rows)
+  wrote language_yearly_by_language/ (65 rows)
+  wrote language_bridges/ (60 rows)
+  wrote language_activity/ (47 rows)
+  wrote language_top_channels/ (120 rows)
+charts
+done

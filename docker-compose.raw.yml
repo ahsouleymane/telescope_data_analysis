@@ -1,5 +1,6 @@
 # Optional add-on: mounts the raw messages (JSONL / ZIP) read-only on /raw. Used only by `make pipeline` (job 1).
 # Set RAW_DIR in .env first.
+# RAW_DIR must point to the folder containing the 25 ZIP files downloaded from GESIS (DOI: 10.7802/2825).
 services:
   telescope:
     volumes:

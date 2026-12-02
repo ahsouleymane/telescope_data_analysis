@@ -1,14 +1,14 @@
 # channel_language_inferred
 
-Channels without a detected language for which a language was inferred (winning vote share >= 0.8). These values are guesses ('inferred'), not detections.
+Channels without a detected language for which a language was inferred (winning vote share >= 0.6). These values are guesses ('inferred'), not detections.
 
 ## How it was generated
 
-`language_analysis_v2.py`, run on 2026-11-14.
+`language_analysis_v2.py`, run on 2026-11-29.
 
 Partition: `bigdata_pipeline/analysis/communities_v2/communities_leiden/communities_leiden.csv` (Leiden, detected without language). Language: `telescope_files/Channel_Language.csv`. Forwards: `telescope_pipeline_files/gold` (all months summed, self-loops removed, minimum weight 1).
 
-## Content (191,621 rows)
+## Content (194,371 rows)
 
 | Column | Meaning |
 |---|---|

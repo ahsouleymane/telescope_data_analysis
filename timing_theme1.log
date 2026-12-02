@@ -1,0 +1,26 @@
+docker compose run --rm telescope    python3 bigdata_pipeline/analysis/community_detection_v2.py --gold telescope_pipeline_files/gold --out bigdata_pipeline/analysis/communities_v2 --figdir bigdata_pipeline/analysis/figures/community_detection --languages telescope_files/Channel_Language.csv
+loaded 6,880,522 monthly edge rows, years 2015-2024
+graph: 267,518 channels, 2,733,450 directed pairs, 31,540,607 forwards (4s)
+Leiden: 822 communities, modularity 0.69, intra share 0.7805
+Infomap: 7,867 communities, modularity 0.5842, intra share 0.6032 (79s)
+  wrote communities_leiden/ (267,518 rows)
+  wrote communities_infomap/ (267,518 rows)
+  wrote community_summary/ (2 rows)
+  wrote community_profiles_leiden/ (822 rows)
+  wrote community_flows_leiden/ (236 rows)
+  wrote community_comparison/ (1 rows)
+  2015: only 96 pairs, skipped
+  2016: only 2,678 pairs, skipped
+  2017: 5,842 channels, 91 communities, Q=0.6008
+  2018: 9,979 channels, 150 communities, Q=0.6027
+  2019: 14,638 channels, 160 communities, Q=0.6034
+  2020: 25,274 channels, 248 communities, Q=0.5998
+  2021: 35,763 channels, 380 communities, Q=0.6737
+  2022: 78,480 channels, 791 communities, Q=0.6166
+  2023: 123,665 channels, 1,042 communities, Q=0.7165
+  2024: 182,621 channels, 1,664 communities, Q=0.7988
+  wrote yearly_communities/ (8 rows)
+  languages: 69,607 channels with a language (1,442 rows without)
+  wrote community_names/ (822 rows)
+  charts written to bigdata_pipeline/analysis/figures/community_detection
+done in 260s -> bigdata_pipeline/analysis/communities_v2

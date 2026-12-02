@@ -1,0 +1,18 @@
+docker compose run --rm telescope    python3 bigdata_pipeline/analysis/source_tracing.py --chains telescope_pipeline_files/gold/chains --clean telescope_pipeline_files/clean_dedup --languages telescope_files/Channel_Language.csv --out bigdata_pipeline/analysis/tracing --figdir bigdata_pipeline/analysis/figures/traceability
+reading chains
+  31,705,915 relays, 0 duplicates removed
+  languages: 69,607 channels with a language (1,442 rows without)
+  wrote tracing_summary/ (13 rows)
+  wrote chain_size_distribution/ (8 rows)
+  wrote delay_distribution/ (8 rows)
+  wrote delay_by_year/ (10 rows)
+  wrote top_sources/ (50 rows)
+  wrote source_concentration/ (6 rows)
+  wrote top_origin_posts/ (100 rows)
+scanning cleaned messages (one pass)
+  wrote traceability_levels/ (4 rows)
+  wrote traceability_by_year/ (33 rows)
+  wrote source_verification/ (7 rows)
+  wrote tracing_protocol.md
+charts
+done

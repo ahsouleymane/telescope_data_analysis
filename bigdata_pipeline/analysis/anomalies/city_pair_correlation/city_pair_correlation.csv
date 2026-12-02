@@ -2,7 +2,7 @@ city_a,city_b,corr_lag0,best_lag_days,best_corr
 Poltava (Ukraine),Zhytomyr (Ukraine),0.776,3,0.857
 Voronezh (Russia),Nizhny Novgorod (Russia),0.789,0,0.789
 Nizhny Novgorod (Russia),Ufa (Russia),0.743,0,0.743
-Odesa (Ukraine),Vinnytsia (Ukraine),0.709,0,0.709
+Odesa (Ukraine),Vinnytsia (Ukraine),0.71,0,0.71
 Voronezh (Russia),Ufa (Russia),0.708,0,0.708
 Saint Petersburg (Russia),Tyumen (Russia),0.69,0,0.69
 Kherson (Ukraine),Vinnytsia (Ukraine),0.682,0,0.682
@@ -377,9 +377,9 @@ Donetsk (Ukraine),Krasnodar (Russia),0.211,0,0.211
 Saratov (Russia),Poltava (Ukraine),0.184,3,0.211
 Krasnodar (Russia),Yekaterinburg (Russia),0.211,0,0.211
 Saratov (Russia),Chelyabinsk (Russia),0.211,0,0.211
-Sevastopol (Russia),Krasnodar (Russia),0.198,2,0.209
 Krasnodar (Russia),Chelyabinsk (Russia),0.209,0,0.209
-Chelyabinsk (Russia),Odesa (Ukraine),0.209,0,0.209
+Sevastopol (Russia),Krasnodar (Russia),0.198,2,0.209
+Chelyabinsk (Russia),Odesa (Ukraine),0.208,0,0.208
 Kharkiv (Ukraine),Kyiv (Ukraine),0.208,0,0.208
 Saint Petersburg (Russia),Saratov (Russia),0.207,0,0.207
 Kyiv (Ukraine),Voronezh (Russia),0.207,0,0.207

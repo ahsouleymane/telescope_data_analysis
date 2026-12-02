@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-11",
+  "date": "2026-11-29",
   "tables": [
     "communities_leiden",
     "communities_infomap",
@@ -8,10 +8,9 @@
     "community_flows_leiden",
     "community_comparison",
     "yearly_communities",
-    "resolution_curve",
     "community_names"
   ],
-  "seconds": 1066,
+  "seconds": 260,
   "args": {
     "gold": "telescope_pipeline_files/gold",
     "out": "bigdata_pipeline/analysis/communities_v2",
@@ -22,9 +21,9 @@
     "infomap_trials": "1",
     "skip_infomap": "False",
     "reuse_leiden": "False",
-    "seed_baseline": "True",
+    "seed_baseline": "False",
     "skip_yearly": "False",
-    "resolution_curve": "True",
+    "resolution_curve": "False",
     "curve_resolutions": "0.5,0.8,1.0,1.2,1.5,2.0",
     "languages": "telescope_files/Channel_Language.csv",
     "top": "20",

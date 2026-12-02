@@ -3,7 +3,7 @@ Russia,Moscow,8116,676,197,23,0,7220
 Russia,Saint Petersburg,3949,481,161,6,0,3301
 Ukraine,Donetsk,3076,266,65,7,0,2738
 Russia,Khabarovsk,1766,167,40,5,0,1554
-Ukraine,Kharkiv,1699,96,14,3,2,1584
+Ukraine,Kharkiv,1700,96,16,3,0,1585
 Russia,Krasnodar,1538,183,54,4,0,1297
 Russia,Sevastopol,1233,176,51,4,0,1002
 Russia,Rostov-on-Don,1079,137,44,5,0,893
@@ -11,7 +11,7 @@ Russia,Vladivostok,880,91,33,3,0,753
 Russia,Irkutsk,846,125,33,2,0,686
 Ukraine,Luhansk,844,101,22,3,0,718
 Belarus,Minsk,803,59,14,0,0,730
-Ukraine,Kyiv,794,88,28,8,2,668
+Ukraine,Kyiv,794,88,28,9,1,668
 Russia,Krasnoyarsk,753,120,51,2,0,580
 Russia,Voronezh,716,123,43,5,0,545
 Russia,Tyumen,690,97,28,1,0,564
@@ -32,21 +32,21 @@ Russia,Nizhny Novgorod,268,51,22,2,0,193
 Ukraine,Kherson,201,28,2,1,0,170
 Ukraine,Mykolaiv,183,26,1,7,0,149
 Russia,Simferopol,162,32,10,1,0,119
-Ukraine,Odesa,150,39,4,2,2,103
-Ukraine,Dnipro,126,24,5,1,1,95
+Ukraine,Odesa,148,39,4,2,1,102
+Ukraine,Dnipro,126,24,5,2,0,95
 Ukraine,Zaporizhzhia,22,17,1,4,0,0
 Ukraine,Poltava,19,17,0,2,0,0
 Ukraine,Vinnytsia,19,18,0,1,0,0
 Iran,Isfahan,14,10,4,0,0,0
-Ukraine,Mariupol,14,11,0,1,2,0
 Kazakhstan,Almaty,14,12,2,0,0,0
 Ukraine,Rivne,12,9,2,1,0,0
+Ukraine,Mariupol,12,11,0,1,0,0
 Kazakhstan,Astana,11,7,4,0,0,0
 Ukraine,Chernihiv,8,8,0,0,0,0
-UK,London,6,2,2,2,0,0
+UK,London,7,2,2,3,0,0
 Ukraine,Zhytomyr,4,4,0,0,0,0
 Iran,Tabriz,4,3,0,1,0,0
-Italy,Rome,4,0,2,0,2,0
+Italy,Rome,4,0,3,0,1,0
 Australia,Sydney,4,3,1,0,0,0
 Germany,Berlin,4,3,1,0,0,0
 Germany,Hamburg,3,2,1,0,0,0

@@ -13,6 +13,7 @@ AN         := bigdata_pipeline/analysis
 FIG        := $(AN)/figures
 META       := telescope_files/Source_Channel_Metadata.csv
 LANGS      := telescope_files/Channel_Language.csv
+TEMPORAL   := telescope_files/Temporal_Channel_Metadata.csv
 GEO        := $(AN)/geo_cities
 GEO_CSV    := $(GEO)/channel_geo/channel_geo.csv
 MIRROR_MOD := fast_mirror_channels_th5-2stp   # module name (without .py) used by review_candidates.py
@@ -22,7 +23,7 @@ script = $(shell find bigdata_pipeline -name '$(1)' -not -path '*/__pycache__/*'
 PY         := python3
 
 .DEFAULT_GOAL := help
-.PHONY: all help build shell lock versions test selftest pipeline job1 job2 job3 job4 job5 job6 \
+.PHONY: timed all help build shell lock versions test selftest pipeline job1 job1b job2 job3 job4 job5 job6 \
         theme1 theme2 theme3 theme4 theme5 th4-1 th4-2 th4-3 th4-4 th4-5 th5-1 th5-2 th5-3 th5-4 th5-5 from-clean all-from-clean digest-clean digest compare app clean-spark
 
 help:  ## list the commands
@@ -55,20 +56,29 @@ selftest:  ## selftest of every analysis script that has one
 pipeline:  ## jobs 1 to 4 from the RAW messages (needs RAW_DIR in .env; not needed for from-clean)
 	docker compose -f docker-compose.yml -f docker-compose.raw.yml run --rm telescope bash $(call script,run_pipeline.sh) /raw $(OUT)
 
-from-clean:  ## jobs 1b, 2, 3, 4 starting from the CLEANED data in $(OUT)/clean (no raw data needed)
+job1b:  ## duplicate removal: clean -> clean_dedup
 	$(RUN) $(PY) $(call script,job1b_dedup*.py) --out $(OUT)
+
+job2:  ## forward chains
 	$(RUN) $(PY) $(call script,job2_chains*.py) --out $(OUT)
+
+job3:  ## monthly edges (channel pair x month)
 	$(RUN) $(PY) $(call script,job3_edges*.py) --out $(OUT) --csv
+
+job4:  ## per-channel statistics
 	$(RUN) $(PY) $(call script,job4_stats*.py) --out $(OUT) --csv
 
-job5:  ## city x day aggregation (needs `make geo` first)
-	$(RUN) $(PY) $(call script,job5_city_daily*.py) --out $(OUT) --geo $(GEO_CSV) --csv
+from-clean:  ## jobs 1b, 2, 3, 4 starting from the CLEANED data in $(OUT)/clean (no raw data needed)
+	$(MAKE) job1b job2 job3 job4
+
+job5:  ## city x day aggregation (needs the channel cities written by th4-2)
+	$(RUN) $(PY) $(call script,job5_city_daily*.py) --out $(OUT) --geo $(GEO_CSV) --csv --hourly
 
 job6:  ## per-channel indicators for theme 5
 	$(RUN) $(PY) $(call script,job6_suspicious*.py) --out $(OUT) --csv
 
 # ---------------------------------------------------------------- analyses by theme
-theme1:  ## communities (Leiden, Infomap, ...)
+theme1:  ## communities (Louvain, ...)
 	$(RUN) $(PY) $(call script,community_detection_v2*.py) --gold $(GOLD) --out $(AN)/communities_v2 --figdir $(FIG)/community_detection --languages $(LANGS)
 
 theme2:  ## languages
@@ -79,19 +89,19 @@ theme3:  ## source tracing
 
 # theme 4: steps th4-1 .. th4-5 (job5 sits between step 3 and step 4: it needs the cities of step 2)
 th4-1:  ## theme 4, step 1: inspect the channel metadata
-	$(RUN) $(PY) $(call script,inspect_metadata_th4-1stp.py)
+	$(RUN) $(PY) $(call script,inspect_metadata_th4-1stp.py) $(META)
 
 th4-2:  ## theme 4, step 2: city of each channel
 	$(RUN) $(PY) $(call script,geo_cities_th4-2stp.py) --metadata $(META) --languages $(LANGS) --gold $(GOLD) --out $(GEO) --figdir $(FIG)/geo_cities
 
 th4-3:  ## theme 4, step 3: profile diagnostic
-	$(RUN) $(PY) $(call script,profiles_diagnostic_th4-3stp.py)
+	$(RUN) $(PY) $(call script,profiles_diagnostic_th4-3stp.py) --metadata $(META) --temporal $(TEMPORAL) --gold $(GOLD)
 
 th4-4:  ## theme 4, step 4: anomaly peaks (needs job5)
-	$(RUN) $(PY) $(call script,anomaly_peaks_th4-4stp.py)
+	$(RUN) $(PY) $(call script,anomaly_peaks_th4-4stp.py) --gold $(GOLD) --out $(AN)/anomalies --figdir $(FIG)/anomalies
 
 th4-5:  ## theme 4, step 5: anomaly maps
-	$(RUN) $(PY) $(call script,anomaly_maps_th4-5stp.py)
+	$(RUN) $(PY) $(call script,anomaly_maps_th4-5stp.py) --anomalies $(AN)/anomalies --coords $(AN)/city_coordinates/city_coordinates.csv --figdir $(FIG)/anomalies
 
 theme4:  ## theme 4 complete, in order: th4-1, th4-2, th4-3, job5, th4-4, th4-5
 	$(MAKE) th4-1 th4-2 th4-3 job5 th4-4 th4-5
@@ -123,10 +133,16 @@ all-from-clean:  ## WHOLE project starting from the cleaned data (the reproducib
 
 # ---------------------------------------------------------------- reproducibility check
 RUN_ID ?= run1
-digest:  ## fingerprint of all results -> digest_$(RUN_ID).tsv   (make digest RUN_ID=run2 after a second run)
+digest:  ## fingerprint of all results -> digest_$(RUN_ID).tsv   (make digest RUN_ID=run_b after a second run)
 	$(RUN) $(PY) $(call script,results_digest.py) --out digest_$(RUN_ID).tsv
 
-digest-clean:  ## fingerprint of the cleaned INPUT data -> digest_clean_$(RUN_ID).tsv (must be identical on both machines)
+timed:  ## time one step and append it to timings.tsv: make timed STEP=job2
+	@test -n "$(STEP)" || { echo "usage: make timed STEP=<target>  (e.g. job2, theme3, th4-4)"; exit 2; }
+	@start=$$(date +%s); $(MAKE) $(STEP); rc=$$?; end=$$(date +%s); \
+	  printf '%s\t%s\t%s\n' "$(STEP)" "$$((end-start))" "$$(date -Iseconds)" >> timings.tsv; \
+	  echo "$(STEP): $$((end-start)) s (appended to timings.tsv)"; exit $$rc
+
+digest-clean:  ## fingerprint of the cleaned INPUT data -> digest_clean_$(RUN_ID).tsv (must be identical in both runs)
 	$(RUN) $(PY) $(call script,results_digest.py) --roots $(OUT)/clean --out digest_clean_$(RUN_ID).tsv
 
 compare:  ## compare two fingerprints: make compare A=run1 B=run2  (exit code 1 if anything differs)

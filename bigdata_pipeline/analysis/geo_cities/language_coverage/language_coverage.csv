@@ -1,7 +1,7 @@
 language,n_channels,n_with_city,share_with_city,in_gazetteer
-ru,85399,25069,0.2936,True
-uk,4454,1472,0.3305,True
-en,3703,77,0.0208,True
+ru,85405,25069,0.2935,True
+uk,4449,1469,0.3302,True
+en,3702,78,0.0211,True
 fa,2853,585,0.205,True
 ,1404,0,0.0,False
 de,945,31,0.0328,True
