@@ -160,15 +160,12 @@ T = {   # all texts of the page: key -> {fr, en, ru}
 }
 
 
-def page_overview(lang: str, kpis: list[tuple[str, str]], tr) -> None:
-    """Render the overview page. `kpis` = (label key, value) pairs; `tr` translates the label keys."""
+def page_overview(lang: str, tr) -> None:
+    """Render the overview page; `tr` translates the page title."""
     g = lambda k: T[k][lang]
     st.title(tr("report_title"))
     st.subheader(g("title"))
     st.write(g("lead"))
-    cols = st.columns(4)
-    for col, (label_key, value) in zip(cols * 2, kpis[:8]):
-        col.metric(tr(label_key), value)
     st.markdown(f"#### {g('origin_h')}")
     st.markdown(g("origin"))
     st.markdown(f"#### {g('goal_h')}")

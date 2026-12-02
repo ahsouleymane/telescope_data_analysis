@@ -847,7 +847,7 @@ def main() -> None:
         st.error(tr("no_dir", path=analysis))
         return
     if page == "overview":
-        page_overview(LANG, PIPELINE_KPI, tr)
+        page_overview(LANG, tr)
     elif page == "report":
         page_report(analysis, data_dir)
     elif page == "pipeline":
